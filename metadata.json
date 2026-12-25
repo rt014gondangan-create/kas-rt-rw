@@ -1,0 +1,6 @@
+{
+  "name": "Kas RT/RW",
+  "description": "Aplikasi pengelolaan keuangan, kas umum, iuran wajib, dana sosial, uang partisipasi, dan simpan pinjam RT/RW yang transparan dan siap offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
